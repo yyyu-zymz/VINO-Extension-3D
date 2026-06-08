@@ -11,14 +11,6 @@ checkpoints/
 *.npy
 *.h5
 *.mat
-data_*/
-dataset*/
-
-*.log
-runs/
-results*/
-*.png
-*.pdf
 
 .env
 .venv

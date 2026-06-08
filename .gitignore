@@ -10,7 +10,6 @@ checkpoints/
 *.npz
 *.npy
 *.h5
-*.mat
 
 .env
 .venv

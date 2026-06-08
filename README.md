@@ -101,7 +101,7 @@ If you find this repository or our extension of the VINO framework to 3D complex
 ```bibtex
 @article{yu2026energy,
   title={Energy-Driven Variational Neural Operators for High-Dimensional Nonlinear PDEs and Spatiotemporal Dynamics},
-  author={Yu, Liwen and Zhong, Yuchen and Chen, Huajie},
+  author={Liwen Yu and Yuchen Zhong and Huajie Chen},
   journal={Under Review},
   year={2026}
 }
